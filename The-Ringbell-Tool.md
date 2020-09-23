@@ -23,4 +23,4 @@ The length tool measures the length of the ring/loop from the core.
 If you want to remove all your measurements, press **clear all* and reset.
 
 ## Ok 
-This button will save your measurements and send you into the Screenshot Editor.
+This button will save your measurements and send you into the [Screenshot Editor](https://github.com/whuang37/biondi_body_client/wiki/The-Screenshot-Editor).
