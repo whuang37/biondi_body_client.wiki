@@ -2,15 +2,15 @@
 ![Angler](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/angler.png)
 <br><br>
 ***
-The angler is a special tool for spears and crescents to help bridge the divide between different morphological categories. The tool has 3 main components, the angle tool, the prong1 tool, and the prong2 tool. Reclicking any of these buttons will delete the previous measurements already made.
+The angler is a special tool for spears and crescents to help bridge the divide between the two morphological categories. The tool has 3 main components, the angle tool, the prong1 tool, and the prong2 tool. Reclicking any of these buttons will delete the previous measurements already made.
 
 ## The Angle tool
 <br><br>
 ![Angle Tool](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/angletool.png)
 <br><br>
-The angle tool is selected by default upon opening the angler.
+The angle tool is selected by default upon opening the Angler.
 
-- With the angle tool selected, click on the most extreme part of the curvature (usually at the tip of the prongs but not always). Then click on the center of the core (can be a little bit of variance) before finally clicking on the most extreme part of the curvature on the other end of the body.
+1. With the angle tool selected, click on the most extreme part of the curvature (usually at the tip of the prongs but not always). Then click on the center of the core (can be a little bit of variance) before finally clicking on the most extreme part of the curvature on the other end of the body.
 This should create an angle like the one seen in the image above.
 
    * In rare cases the core may be offset to the side of the body. In this case, take your measure from one prong to the point where the two prongs would have met in the middle to the other prong.
@@ -33,4 +33,4 @@ After taking the angle measurements, measure the length of each prong with the p
 If you want to remove all your measurements, press **clear all* and reset.
 
 ## Ok 
-This button will save your measurements and send you into the screenshot editor.
+This button will save your measurements and send you into the Screenshot Editor.
