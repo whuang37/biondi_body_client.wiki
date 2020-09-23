@@ -75,8 +75,7 @@ Clicking this options turns your cursor into a cross. When clicking the main ima
 <br><br>
 
 ### Open Image Viewer
-The image viewer is a specialized photo viewer where you can view bodies that you previously annotated. More on the Image Viewer on the Image Viewer wiki page.
-
+The [Image Viewer](https://github.com/whuang37/biondi_body_client/wiki/The-Image-Viewer) is a specialized photo viewer where you can view bodies that you previously annotated.
 ### Set Window to Original Size
 Restores the main window to its original dimensions.
 
