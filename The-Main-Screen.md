@@ -46,7 +46,7 @@ Opens a new case to switch through different analyses if necessary.
 
 ### Export images
 <br><br>
-![Exporting Images](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/export.png)
+![Exporting Images](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/export_images.png)
 <br><br>
 - **Case Name:** Enter the name of the case (ex. UCI-26-18_Other.1_WH)
 - **Folder Path:** Enter a new empty folder where all the exported files will be saved.
