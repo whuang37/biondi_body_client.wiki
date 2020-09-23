@@ -17,4 +17,4 @@ Underneath the footnotes, there is a entry box where you can enter in notes on t
 If you are not the original owner of this case, the bottom left has an entry box where you can enter in a temporary annotator name. 
 
 # Ok
-After you have categorized this body to the best of your ability. Click Ok. If the body is a crescent/spear you will be taken to the Angler Tool. If the body is a ring/kettlebell you will be taken to the Ringbell Tool. Otherwise you will be taken directly to Lil'Snippy.
+After you have categorized this body to the best of your ability. Click Ok. You will be prompted to take a screenshot with Lil'Snippy.
