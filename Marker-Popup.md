@@ -17,4 +17,4 @@ Underneath the footnotes, there is a entry box where you can enter in notes on t
 If you are not the original owner of this case, the bottom left has an entry box where you can enter in a temporary annotator name. 
 
 # Ok
-After you have categorized this body to the best of your ability. Click Ok. You will be prompted to take a screenshot with Lil'Snippy.
+After you have categorized this body to the best of your ability. Click Ok. You will be prompted to take a screenshot with [Lil'Snippy](https://github.com/whuang37/biondi_body_client/wiki/Lil'Snippy).
