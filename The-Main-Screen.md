@@ -8,6 +8,12 @@ The main screen is the home where you will do most of your annotation work. Ther
 <br><br>
 The first thing you might notice on this screen is the large image in the center. This is the grid file image entered when initiating a case which can be marked up and annotated as you work. **Right Click** on any position in the image to create a [marker](https://github.com/whuang37/biondi_body_client/wiki/Marker-Popup).
 
+## Grid Markers
+<br><br>
+![Grid Marker](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/Grid Marker.png)
+<br><br>
+As you work, you may notice grid markers popup where you right-clicked and saved a body. These mark the position of where you recorded a body. Click on one to open the image viewer and take a closer look at that body's information and images.
+
 # The Grid Jumper
 <br><br>
 ![Grid Jumper](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/grid_jumper.png)
