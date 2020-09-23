@@ -10,7 +10,7 @@ The first thing you might notice on this screen is the large image in the center
 
 ## Grid Markers
 <br><br>
-![Grid Marker](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/Grid Marker.png)
+![Grid Marker](https://github.com/whuang37/biondi_body_client/blob/master/screenshots/gridmarker.png)
 <br><br>
 As you work, you may notice grid markers popup where you right-clicked and saved a body. These mark the position of where you recorded a body. Click on one to open the image viewer and take a closer look at that body's information and images.
 
